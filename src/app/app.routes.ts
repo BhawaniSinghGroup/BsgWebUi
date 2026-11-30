@@ -11,6 +11,8 @@ export const routes: Routes = [
 
     { path: 'services', component: ContentPageComponent, data: { page: 'services' }, title: 'Services | Bhawani Singh Group' },
 
+    { path: 'freelancing', component: ContentPageComponent, data: { page: 'services' }, title: 'Freelancing | Bhawani Singh Group' },
+
     { path: 'services/:slug', component: ServicePageComponent },
 
     { path: 'products', component: ContentPageComponent, data: { page: 'products' }, title: 'Products | Bhawani Singh Group' },
